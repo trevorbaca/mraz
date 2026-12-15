@@ -1,6 +1,6 @@
 % Mráz (2017) for piano
 
-\version "2.25.26"
+\version "2.26.0"
 
 \include "stylesheet.ily"
 \include "layout.ily"
