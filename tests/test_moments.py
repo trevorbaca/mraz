@@ -35,8 +35,7 @@ def show_moment(moment, moment_name):
 
 def test_moment_2():
     string = show_moment(mraz.library.moment_2(), "moment_2")
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         moment_2.stage_2.rh:
           2.2.R.1:
             1: <6, 12, 16, 17, 20>
@@ -67,14 +66,12 @@ def test_moment_2():
             2: <0, 4, 5, 8>
             3: <10, 15, 23, 31>
             4: <11, 21, 26>
-        """
-    )
+        """)
 
 
 def test_moment_4():
     string = show_moment(mraz.library.moment_4(), "moment_4")
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         moment_4.stage_1.rh:
           4.1.R.1: PC<3, 1, 0, 10>
           4.1.R.2: PC<3, 1, 0, 10>
@@ -135,14 +132,12 @@ def test_moment_4():
           4.6.R.1: {17, 27, 36, 40, 42, 46}
           4.6.R.2: {-3, 7, 8, 11, 13, 17, 27, 36}
           4.6.R.3: {4, 6, 10, 21, 31, 32, 35, 37}
-        """
-    )
+        """)
 
 
 def test_moment_5():
     string = show_moment(mraz.library.moment_5(), "moment_5")
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         moment_5.stage_1.rh:
           5.1.R.1: PC<0, 2, 3, 5>
         moment_5.stage_1.lh:
@@ -182,14 +177,12 @@ def test_moment_5():
           5.2.L.7: PC<11, 3>
           5.2.L.8: PC<1, 8, 4>
           5.2.L.9: PC<10, 1, 11, 7>
-        """
-    )
+        """)
 
 
 def test_moment_6():
     string = show_moment(mraz.library.moment_6(), "moment_6")
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         moment_6.stage_1.rh:
           6.1.R.1: PC<6, 9, 11>
           6.1.R.2: PC<0, 8, 11, 1>
@@ -201,14 +194,12 @@ def test_moment_6():
           6.1.L.2: PC<11, 0, 2, 1>
           6.1.L.3: PC<2, 5, 7, 3, 4>
           6.1.L.4: PC<6, 5>
-        """
-    )
+        """)
 
 
 def test_moment_7():
     string = show_moment(mraz.library.moment_7(), "moment_7")
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         moment_7.stage_1.rh:
           7.1.R.1:
             1: PC<4, 1, 0, 2, 6, 2>
@@ -262,14 +253,12 @@ def test_moment_7():
             3: PC<7, 6, 4, 5, 9, 11, 4>
           7.1.L.5:
             1: PC<10, 4, 8, 9, 0, 2, 7>
-        """
-    )
+        """)
 
 
 def test_moment_8():
     string = show_moment(mraz.library.moment_8(), "moment_8")
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         moment_8.stage_3.rh:
           8.3.R.1: PC<7, 6>
           8.3.R.2: PC<7, 9, 1>
@@ -292,5 +281,4 @@ def test_moment_8():
           8.3.L.4: PC<7, 5, 1>
           8.3.L.5: PC<2, 4, 8, 6>
           8.3.L.6: PC<4, 5, 7>
-        """
-    )
+        """)

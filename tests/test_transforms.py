@@ -10,13 +10,11 @@ def test_silver_start():
         string = f"{name}: {str(segment)}"
         strings.append(string)
     string = "\n".join(strings)
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         J: PC<4, 6, 10>
         K: PC<9, 7, 8, 11, 9, 1>
         L: PC<0, 2, 3, 5>
-        """
-    )
+        """)
 
 
 def test_silver_transform_1():
@@ -26,8 +24,7 @@ def test_silver_transform_1():
         string = f"{name}: {str(segment)}"
         strings.append(string)
     string = "\n".join(strings)
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         r0(J): PC<4, 6, 10>
         r0(K): PC<9, 7, 8, 11, 9, 1>
         r0(L): PC<0, 2, 3, 5>
@@ -64,8 +61,7 @@ def test_silver_transform_1():
         r-3(L): PC<5, 0, 2, 3>
         r-2(J): PC<10, 4, 6>
         r-5(K): PC<1, 9, 7, 8, 11, 9>
-        """
-    )
+        """)
 
 
 def test_silver_transform_2():
@@ -75,8 +71,7 @@ def test_silver_transform_2():
         string = f"{name}: {str(segment)}"
         strings.append(string)
     string = "\n".join(strings)
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         r0(J): PC<4, 6, 10>
         r0(K): PC<9, 7, 8, 11, 9, 1>
         r0(L): PC<0, 2, 3, 5>
@@ -95,8 +90,7 @@ def test_silver_transform_2():
         r0(J): PC<4, 6, 10>
         r-3(K): PC<11, 9, 1, 9, 7, 8>
         S: PC<2, 3, 5, 0, 9, 1, 9, 7, 8, 11, 3, 5, 0, 2, 6, 10, 4, 5, 0, 2, 3, 10, 4, 6, 1, 9, 7, 8, 11, 9>
-        """
-    )
+        """)
 
 
 def test_silver_transform_3():
@@ -106,8 +100,7 @@ def test_silver_transform_3():
         string = f"{name}: {str(segment)}"
         strings.append(string)
     string = "\n".join(strings)
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         r0(J): PC<4, 6, 10>
         r0(K): PC<9, 7, 8, 11, 9, 1>
         r0(L): PC<0, 2, 3, 5>
@@ -126,8 +119,7 @@ def test_silver_transform_3():
         r0(J): PC<4, 6, 10>
         r-3(K): PC<11, 9, 1, 9, 7, 8>
         R(S): PC<9, 11, 8, 7, 9, 1, 6, 4, 10, 3, 2, 0, 5, 4, 10, 6, 2, 0, 5, 3, 11, 8, 7, 9, 1, 9, 0, 5, 3, 2>
-        """
-    )
+        """)
 
 
 def test_silver_transform_4():
@@ -137,8 +129,7 @@ def test_silver_transform_4():
         string = f"{name}: {str(segment)}"
         strings.append(string)
     string = "\n".join(strings)
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         r0(J): PC<4, 6, 10>
         r0(K): PC<9, 7, 8, 11, 9, 1>
         r0(L): PC<0, 2, 3, 5>
@@ -157,8 +148,7 @@ def test_silver_transform_4():
         r0(J): PC<4, 6, 10>
         r-3(K): PC<11, 9, 1, 9, 7, 8>
         IAIR(S): PC<10, 0, 7, 8, 10, 2, 5, 3, 9, 4, 1, 11, 6, 3, 9, 5, 1, 11, 6, 4, 0, 7, 8, 10, 2, 10, 11, 6, 4, 1>
-        """
-    )
+        """)
 
 
 def test_silver_transform_5():
@@ -168,8 +158,7 @@ def test_silver_transform_5():
         string = f"{name}: {str(segment)}"
         strings.append(string)
     string = "\n".join(strings)
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         r0(J): PC<4, 6, 10>
         r0(K): PC<9, 7, 8, 11, 9, 1>
         r0(L): PC<0, 2, 3, 5>
@@ -204,8 +193,7 @@ def test_silver_transform_5():
         IAIR(S).4: PC<11, 6, 4>
         IAIR(S).5: PC<0, 7, 8, 10, 2, 10, 11>
         IAIR(S).6: PC<6, 4, 1>
-        """
-    )
+        """)
 
 
 def test_silver_transform_6():
@@ -215,8 +203,7 @@ def test_silver_transform_6():
         string = f"{name}: {str(segment)}"
         strings.append(string)
     string = "\n".join(strings)
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         T0r0(J): PC<4, 6, 10>
         T0r0(K): PC<9, 7, 8, 11, 9, 1>
         T0r0(L): PC<0, 2, 3, 5>
@@ -251,8 +238,7 @@ def test_silver_transform_6():
         T11(IAIR(S).4): PC<10, 5, 3>
         T11(IAIR(S).5): PC<11, 6, 7, 9, 1, 9, 10>
         T11(IAIR(S).6): PC<5, 3, 0>
-        """
-    )
+        """)
 
 
 def test_silver_transform_7():
@@ -262,8 +248,7 @@ def test_silver_transform_7():
         string = f"{name}: {str(segment)}"
         strings.append(string)
     string = "\n".join(strings)
-    assert abjad.string.normalize(string) == abjad.string.normalize(
-        """
+    assert abjad.string.normalize(string) == abjad.string.normalize("""
         T0r0(J): PC<4, 6, 10>
         T0r0(K): PC<9, 7, 8, 11, 9, 1>
         T0r0(L): PC<0, 2, 3, 5>
@@ -298,5 +283,4 @@ def test_silver_transform_7():
         RT11(IAIR(S).4): PC<3, 5, 10>
         T11(IAIR(S).5): PC<11, 6, 7, 9, 1, 9, 10>
         T11(IAIR(S).6): PC<5, 3, 0>
-        """
-    )
+        """)
